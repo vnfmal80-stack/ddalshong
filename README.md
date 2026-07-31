@@ -1,4 +1,4 @@
-# 우리 반 앱
+# 너희 반 앱
 
 React + TypeScript + Vite 기반 웹앱. 백엔드는 Supabase.
 
